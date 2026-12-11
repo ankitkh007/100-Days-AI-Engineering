@@ -58,8 +58,8 @@
 
 
 from dotenv import load_dotenv
+from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
-from langchain_core.messages import SystemMessage, HumanMessage
 
 load_dotenv()
 
@@ -69,7 +69,7 @@ model = ChatGoogleGenerativeAI(
 
 history = [
     SystemMessage(
-        content="You are an AI engineering teacher. Explain everything in simple English."
+        content="You are an AI engineering teacher. Explain everything in simple Hinglish."
     )
 ]
 
